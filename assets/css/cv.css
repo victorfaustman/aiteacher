@@ -1,0 +1,62 @@
+.cv-page { max-width: 860px; }
+.cv-page .minimal-top { margin-bottom: 48px; }
+.cv-intro { padding: 8px 0 30px; }
+.cv-intro h1 { max-width: 700px; font-size: clamp(36px, 5vw, 52px); }
+.cv-role { margin-top: 12px; color: var(--accent); font-size: 19px; font-weight: 700; }
+.cv-summary { max-width: 680px; margin-top: 12px; font-size: 17px; }
+.cv-location { margin-top: 8px; font-size: 13px; }
+.cv-actions { margin-top: 22px; }
+.cv-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 34px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.cv-highlights > div { display: grid; gap: 2px; padding: 16px 18px; border-right: 1px solid var(--line); }
+.cv-highlights > div:first-child { padding-left: 0; }
+.cv-highlights > div:last-child { border-right: 0; }
+.cv-highlights strong { font-size: 18px; }
+.cv-highlights span { color: var(--muted); font-size: 13px; }
+.cv-section { padding-block: 24px; }
+.cv-section-lead { max-width: 750px; }
+.cv-skill-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin-top: 8px; }
+.cv-skill-groups article { padding: 15px 0; border-bottom: 1px solid var(--line); }
+.cv-skill-groups h3 { font-size: 16px; }
+.cv-skill-groups p { margin-top: 5px; font-size: 14px; }
+.cv-timeline .simple-card { padding-block: 16px; }
+.cv-timeline h3 { font-size: 17px; }
+.cv-projects .resource-row { padding-block: 17px; }
+.cv-projects .resource-copy h2 { font-size: 19px; }
+.cv-contact > p { margin-top: 8px; }
+.cv-languages { margin-top: 15px; font-size: 14px; }
+.cv-languages strong { color: var(--ink); }
+.cv-footer { max-width: 860px; }
+@media (max-width: 600px) {
+  .cv-highlights { grid-template-columns: minmax(0, 1fr); }
+  .cv-highlights > div, .cv-highlights > div:first-child { padding: 12px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+  .cv-highlights > div:last-child { border-bottom: 0; }
+  .cv-skill-groups { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  @page { margin: 15mm; }
+  body { display: block; color: #242020; background: #fff; font-size: 10pt; }
+  .cv-page, .cv-footer { width: 100%; max-width: none; margin: 0; padding: 0; }
+  .minimal-top, .cv-actions, .cv-projects .link-arrow, .cookie-notice { display: none !important; }
+  .cv-intro { padding: 0 0 12px; }
+  .cv-intro h1 { font-size: 25pt; }
+  .cv-role { margin-top: 5px; font-size: 13pt; }
+  .cv-summary { margin-top: 5px; font-size: 10pt; }
+  .cv-location { margin-top: 4px; font-size: 9pt; }
+  .cv-highlights { margin-top: 12px; }
+  .cv-highlights > div { padding: 7px 10px; }
+  .cv-highlights strong { font-size: 11pt; }
+  .cv-section { padding-block: 11px; break-inside: avoid; }
+  .cv-section h2 { font-size: 15pt; }
+  .cv-timeline .simple-card { padding-block: 7px; break-inside: avoid; }
+  .cv-timeline h3, .cv-projects .resource-copy h2 { font-size: 10.5pt; }
+  .cv-timeline p, .cv-section-lead, .cv-projects .resource-copy p, .cv-contact p { font-size: 9pt; }
+  .cv-skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; }
+  .cv-skill-groups article { padding: 5px 0; }
+  .cv-skill-groups h3 { font-size: 9.5pt; }
+  .cv-skill-groups p { margin-top: 2px; font-size: 8.5pt; }
+  .cv-projects .resource-row { padding-block: 7px; }
+  .cv-projects .resource-row, .cv-projects h2 { color: #242020; }
+  .cv-footer { padding-top: 10px; font-size: 9pt; }
+  .cv-footer a { color: #242020; }
+  .cv-languages { margin-top: 7px; font-size: 9pt; }
+}
