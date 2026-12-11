@@ -23,8 +23,6 @@
 .cv-projects .resource-row { padding-block: 17px; }
 .cv-projects .resource-copy h2 { font-size: 19px; }
 .cv-contact > p { margin-top: 8px; }
-.cv-languages { margin-top: 15px; font-size: 14px; }
-.cv-languages strong { color: var(--ink); }
 .cv-footer { max-width: 860px; }
 @media (max-width: 600px) {
   .cv-highlights { grid-template-columns: minmax(0, 1fr); }
@@ -58,5 +56,4 @@
   .cv-projects .resource-row, .cv-projects h2 { color: #242020; }
   .cv-footer { padding-top: 10px; font-size: 9pt; }
   .cv-footer a { color: #242020; }
-  .cv-languages { margin-top: 7px; font-size: 9pt; }
 }
